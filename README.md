@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="./docs/images/app-icon.svg" width="100" alt="耳机按钮 → 语音热键项目图标" />
+
 # 耳机按钮 → 语音热键
+
+</div>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Windows x64](https://img.shields.io/badge/Windows-x64-blue)](https://github.com/Alervery/headset-hotkey/releases/latest)
