@@ -1,0 +1,9 @@
+/target/
+*.exe
+*.pdb
+self-test-result.txt
+verification-result.txt
+.env*
+*.log
+settings.ini
+settings.txt
